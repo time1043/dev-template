@@ -5,7 +5,9 @@
   "main": "index.js",
   "types": "module",
   "scripts": {
-    "dev": "tsc --noEmit && tsx watch ./src/main.ts"
+    "dev": "tsc --noEmit && tsx watch ./src/main.ts",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
   },
   "keywords": [],
   "author": "",
@@ -22,6 +24,7 @@
   "devDependencies": {
     "@tsconfig/node-lts": "^26.0.1",
     "@types/node": "^26.6.11",
+    "oxfmt": "^0.82.0",
     "typescript": "^7.0.2"
   },
   "dependencies": {
