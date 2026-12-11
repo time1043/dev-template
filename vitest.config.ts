@@ -8,6 +8,7 @@ export default defineConfig({
     },
   },
   test: {
-    // ... Specify options here.
+    // https://vitest.dev/config/globals#globals
+    globals: true,
   },
 })

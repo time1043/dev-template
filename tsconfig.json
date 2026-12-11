@@ -1,6 +1,7 @@
 {
   "extends": "@tsconfig/node-lts",
   "compilerOptions": {
+    "types": ["vitest/globals"],
     "paths": {
       "@/*": ["./src/*"]
     },
